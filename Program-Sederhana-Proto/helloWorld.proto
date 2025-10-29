@@ -1,0 +1,18 @@
+// helloworld.proto
+syntax = "proto3";
+
+// Service "Greeter"
+service Greeter {
+  // RPC "SayHello"
+  rpc SayHello (HelloRequest) returns (HelloReply) {}
+}
+
+//(request)
+message HelloRequest {
+  string name = 1;
+}
+
+//(response)
+message HelloReply {
+  string message = 1;
+}
